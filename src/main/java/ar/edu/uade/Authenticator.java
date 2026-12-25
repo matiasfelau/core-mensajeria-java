@@ -33,7 +33,7 @@ public class Authenticator {
                 .replyTo(replyQueueName)
                 .build();
 
-        channel.basicPublish("", "gestion_interna.rpc", props, message.getBytes("UTF-8"));
+        channel.basicPublish("", "autenticacion.rpc", props, message.getBytes("UTF-8"));
 
         final CompletableFuture<String> response = new CompletableFuture<>();
 
